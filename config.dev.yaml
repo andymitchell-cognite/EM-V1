@@ -1,9 +1,9 @@
 environment:
   name: dev
-  project: <my-project-dev>
+  project: hanwhaocean-datamodel-sandbox
   validation-type: dev
   selected:
-  - modules/
+  - cdf_common
 
 variables:
   modules:
@@ -171,3 +171,9 @@ variables:
         search_dm_version: v1
         search_data_model_external_id: dm_oil_and_gas_domain_model_search
         search_data_model_name: Oil and Gas Domain Model Search
+
+      project_progress:
+        schema_space: sp_project_progress # Space for the ProgressRecord container, view and data model
+        instance_space: inst_project_progress # Space holding the progress record nodes
+        dm_version: v1
+        data_model_external_id: dm_project_progress

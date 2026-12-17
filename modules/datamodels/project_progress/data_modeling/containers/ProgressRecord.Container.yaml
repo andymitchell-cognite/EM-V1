@@ -1,0 +1,43 @@
+space: "{{schema_space}}"
+externalId: ProgressRecord
+name: ProgressRecord
+usedFor: node
+description: >-
+  One progress measurement for one discipline of one project at one reporting date.
+  Plan, forecast and actual are cumulative percent complete (0-100) for that discipline.
+properties:
+  projectCode:
+    type: {type: text, list: false, collation: ucs_basic}
+    nullable: false
+    name: Project code
+  discipline:
+    type: {type: text, list: false, collation: ucs_basic}
+    nullable: false
+    name: Discipline
+  reportingDate:
+    type: {type: date, list: false}
+    nullable: false
+    name: Reporting date
+  disciplineWeight:
+    type: {type: float64, list: false}
+    nullable: true
+    name: Discipline weight
+    description: Share of total project scope (0-1) used to roll disciplines up to an overall S-curve.
+  planPercent:
+    type: {type: float64, list: false}
+    nullable: true
+    name: Plan (cumulative %)
+  forecastPercent:
+    type: {type: float64, list: false}
+    nullable: true
+    name: Forecast (cumulative %)
+  actualPercent:
+    type: {type: float64, list: false}
+    nullable: true
+    name: Actual (cumulative %)
+    description: Empty for future reporting dates.
+indexes:
+  projectDate:
+    indexType: btree
+    properties: [projectCode, reportingDate]
+    cursorable: true

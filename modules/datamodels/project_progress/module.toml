@@ -1,0 +1,4 @@
+[module]
+title = "Project Progress (S-curve) data model"
+id = "dp:models:project_progress"
+package_id = "dp:models"
