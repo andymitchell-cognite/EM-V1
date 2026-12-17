@@ -1,0 +1,6 @@
+- space: "{{schema_space}}"
+  name: Project Progress schema
+  description: Containers, views and data model for project progress (S-curve) tracking.
+- space: "{{instance_space}}"
+  name: Project Progress instances
+  description: Progress records (plan / forecast / actual) per discipline and reporting period.

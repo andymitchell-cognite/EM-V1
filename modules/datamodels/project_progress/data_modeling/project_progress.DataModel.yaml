@@ -1,0 +1,10 @@
+space: "{{schema_space}}"
+externalId: "{{data_model_external_id}}"
+version: "{{dm_version}}"
+name: Project Progress
+description: Project progress tracking (plan, forecast, actual) for S-curve reporting.
+views:
+  - space: "{{schema_space}}"
+    externalId: ProgressRecord
+    version: "{{dm_version}}"
+    type: view

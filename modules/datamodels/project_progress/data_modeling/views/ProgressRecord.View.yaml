@@ -1,0 +1,13 @@
+space: "{{schema_space}}"
+externalId: ProgressRecord
+version: "{{dm_version}}"
+name: Progress record
+description: Cumulative plan / forecast / actual percent complete per discipline and reporting date.
+properties:
+  projectCode: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: projectCode}
+  discipline: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: discipline}
+  reportingDate: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: reportingDate}
+  disciplineWeight: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: disciplineWeight}
+  planPercent: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: planPercent}
+  forecastPercent: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: forecastPercent}
+  actualPercent: {container: {space: "{{schema_space}}", externalId: ProgressRecord, type: container}, containerPropertyIdentifier: actualPercent}

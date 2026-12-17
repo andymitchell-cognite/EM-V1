@@ -1,12 +1,257 @@
 {
-  "version": 1,
   "skills": {
+    "aura-review": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "0d28a1cfc41dc7571d6a713e22b6ef5d831d1f851c88221ddee203c9e216afd7",
+      "skillPath": "skills/aura-review/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "call-cognite-function": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "009311017548066c34a0464caaf56d68e3eece4452b206d12ed14bbc30ffb5b9",
+      "skillPath": "skills/call-cognite-function/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "code-quality": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "47c0693bd6b0b41e818ddda7d38932a49c035d2e3259cb49845a2bbcb6ba22f2",
+      "skillPath": "skills/code-quality/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
     "cognite": {
+      "computedHash": "e8f27a38cdccd2992e57b1e2a166d15aeb2db46ec54c54c26407a23b5d73cea2",
       "source": "docs.cognite.com",
-      "sourceUrl": "https://docs.cognite.com",
       "sourceType": "well-known",
-      "computedHash": "866e8553eed54fee0905b21303dde4591e6a1d83493db8f48ddc5bb4d2833ab7",
+      "sourceUrl": "https://docs.cognite.com",
       "wellKnownDigest": "sha256:2e1302f075ca4cf907bbebf60f376afe813637296e12c529a91c08888cc1ed70"
+    },
+    "connect-atlas-mcp": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "88698e255263a28f3b8c83e0476952024f500857e6012c1965d5dc2a81609f6b",
+      "skillPath": "skills/connect-atlas-mcp/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "correctness-and-error-handling": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "e22bcf83b1abcc823be9cbb442b43f6c0a859de062915b452601d042d55d5541",
+      "skillPath": "skills/correctness-and-error-handling/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "create-agent": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "1582735742efa19880951995e3423faa5abf748b2ad7b7d7bc0268613637031a",
+      "skillPath": "skills/create-agent/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "create-client-tool": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "3b1eae1dfee8353b7da68a6627c375fc575ebab7d3076704f2389167015ebf5c",
+      "skillPath": "skills/create-client-tool/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "dependencies-audit": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "21f30c9d0866da00a57e6c0d840ac30c8c882b3b0fa958311a6773b3807fc1ab",
+      "skillPath": "skills/dependencies-audit/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "design": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "424368dcd0ca80346f914a877bd590f4233b8df9132ada0de1b75842aaec7c0d",
+      "skillPath": "skills/design/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "dm-graph-traversal": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "ab42d2fb60ca0117bdbbd5802ca32ea98085c3bb47241537899725c96048d63e",
+      "skillPath": "skills/dm-graph-traversal/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "dm-limits-and-best-practices": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "bfb809317443393ef214b10bdcfac7e60e4a0b0a6debbf4765c033d2ec63953f",
+      "skillPath": "skills/dm-limits-and-best-practices/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "flows-app-brief": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "393b02f90d0b0066e6bcd2d4872ddcbadd599c9465bc845b84624e1fdb7e2c41",
+      "skillPath": "skills/flows-app-brief/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "flows-code-review": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "6288e591d9b812d8497659ac66e7cf99782fabf6f1817d2cf25334592cbd6fc3",
+      "skillPath": "skills/flows-code-review/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "flows-design-review": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "9de52d5ef77aa81a0d30f1e4f14a60eb838e8ea17c65afe1e684c2cb96970224",
+      "skillPath": "skills/flows-design-review/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "flows-external-app-submit": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "5c9bb18339f3975585508add494d4609526bbad07ee5b100c47d4f02557abe82",
+      "skillPath": "skills/flows-external-app-submit/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "flows-review-checks": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "82b192ec3a5a167f486605c650aa29effc6bd5ff22cd34578d19f01aed5f14df",
+      "skillPath": "skills/flows-review-checks/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "graph-viewer": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "525a04efbc4179a84069a628464337bc0270ee9cc9ee8b10c107db5c53ebee04",
+      "skillPath": "skills/graph-viewer/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "handle-startup-state": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "1753d3ad8a73bfc1eff00ae50e957f88a04d39d63b5007282bd452c073acd14b",
+      "skillPath": "skills/handle-startup-state/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "hide-show-shell": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "5e41cac1c6f223dadf87de31779e6326e829462b6473b4356097c1f7a3411788",
+      "skillPath": "skills/hide-show-shell/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "integrate-atlas-chat": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "fdf611180659e1f72e45469d0525b09461321e128a8e5b0ef46c5494289dc8c3",
+      "skillPath": "skills/integrate-atlas-chat/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "integrate-file-viewer": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "2bca15bf348672428f2241e992ae60876adc30a96a021c47ae10e958c7361c4b",
+      "skillPath": "skills/integrate-file-viewer/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "integrate-fusion-agent": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "031e918fabba94663502116ea7c9a4c855855d2644e2e04ad73ded32dd4156cd",
+      "skillPath": "skills/integrate-fusion-agent/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "integrate-todo-list": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "bda1e2cca452e0d973880b690b044877f34f95d91281ce425f0d3943b9a60687",
+      "skillPath": "skills/integrate-todo-list/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "migrate-app-to-flows": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "bafa3ceb81b228eef4e7a4905f0507ac23d3a96f0b12d1d7a8c007242a680f35",
+      "skillPath": "skills/migrate-app-to-flows/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "performance": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "30e72968aa5027cefa20210d06b112f6567697d39d11373b87413b38b000647e",
+      "skillPath": "skills/performance/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "pull-changes-resolve-conflicts": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "1b1cffed0c770785e8098278b9684a514f74ebba01d80822b08ef5d81ddfbc0b",
+      "skillPath": "skills/pull-changes-resolve-conflicts/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "reveal-3d": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "c2339092db2cae5f3b0fb8974e9bd35c74c8a4ddd07c7f243d5395ad750c4104",
+      "skillPath": "skills/reveal-3d/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "security": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "aae3f02e59dcb4a5c3c038eb9a11b2071d265e8711fb1c8ffa09358f93c17611",
+      "skillPath": "skills/security/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "setup-flows-auth": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "d02bab9dea35db869349af9940240ad0b50c885988b465ee373476756f33eccb",
+      "skillPath": "skills/setup-flows-auth/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "setup-python-tools": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "b6c8645dafbd8645c01c796478a1f2eaafb3ad7cbb273c75ba5850713a7ec779",
+      "skillPath": "skills/setup-python-tools/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "skill-creator": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "318126e8ad8df149d665314c2a6a8e91d9c5876c5e63e4b785dcaf3f0e088cf5",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "start-flows-app": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "e6415af2a677935ff3119ad30d8b54a699c6fc17989180baf088c8c206f3ffca",
+      "skillPath": "skills/start-flows-app/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "test-coverage": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "47d05fa0d871b37b2caf501e31666273d70774281dcdcf0fbe0428ff0850bf6a",
+      "skillPath": "skills/test-coverage/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "tygen": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "8312129fea2014037afb9bd2ba53a2c61168c0a8f1fc5af21bd4906f2ecc8861",
+      "skillPath": "skills/tygen/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
+    },
+    "use-topbar": {
+      "commit": "2f1af957c0c367ad936e77fdccc44291eb5f6072",
+      "computedHash": "2a49caab5d310bea585405d7068d8a5f4c0a42bde7053d46dea49d4a96f9789e",
+      "skillPath": "skills/use-topbar/SKILL.md",
+      "source": "cognitedata/builder-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
