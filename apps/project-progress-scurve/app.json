@@ -1,0 +1,16 @@
+{
+  "name": "Project Progress S-Curve",
+  "description": "S-curve of plan, forecast and actual progress by discipline",
+  "externalId": "project-progress-scurve",
+  "versionTag": "0.0.1",
+  "infra": "appsApi",
+  "deployments": [
+    {
+      "org": "hanwhaocean-sandbox",
+      "project": "hanwhaocean-datamodel-sandbox",
+      "baseUrl": "https://az-dsm-003.cognitedata.com",
+      "deployClientId": "",
+      "deploySecretName": "HANWHAOCEAN_SANDBOX_HANWHAOCEAN_DATAMODEL_SANDBOX_AZ_DSM_003"
+    }
+  ]
+}
